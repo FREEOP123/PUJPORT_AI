@@ -1,0 +1,6 @@
+venv/
+blip_finetuned/
+*.pt
+*.pth
+*.ckpt
+*.pkl

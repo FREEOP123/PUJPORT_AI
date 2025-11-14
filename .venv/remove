@@ -1,2 +1,0 @@
-git rm -r --cached venv
-git rm -r --cached blip_finetuned
